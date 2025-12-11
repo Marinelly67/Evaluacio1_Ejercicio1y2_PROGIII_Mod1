@@ -1,0 +1,42 @@
+<!-- Documentación:  
+Ejercicio de Animal favorito con Node.js
+Evaluación Práctica 1 - Ejercicio 1.
+Desarrollado por: Marinelly Rodriguez.
+Fecha de creación: 07-12-2025.
+Nombre del archivo: form.html
+Función: Formulario para capturar la información del Animal Favorito.
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Animal Favorito</title>
+</head>
+
+<body>
+    <!-- Inicio del Contenedor principal para la captura de los Datos -->
+    <div class="container">
+        <!-- Incorporación de el logo de la Univeridad -->
+        <img src="/image/logo_uneti.png" width="150" class="rounded-image" alt="Imagen del Animal Favorito">
+        <br>
+        <h1>¿Cuál es tu animal favorito?</h1>
+        <form action="/submit" method="post">
+            <!-- Sección de captura de datos o información para ser enviados -->
+            <label for="name">Nombre del Usuario:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="animal">Nombre del Animal:</label>
+            <input type="text" id="animal" name="animal" required>
+            <br><br><br>
+            <!-- Sección de los Botones Retornar al index.html y Enviar -->
+            <a href="/" class="btn">Retornar al Principio</a>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!-- Documentación:  
+Ejercicio de Animal favorito con Node.js
+Evaluación Práctica 1 - Ejercicio 1.
+Desarrollado por: Marinelly Rodriguez.
+Fecha de creación: 07-12-2025.
+Nombre del archivo: view_salida.html
+Función: Pagina de Salida de los Resultados, muestra la información enviada desde el
+         el archivo del form.html
+-->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Ruta de enlace con el archivo de los Estilos -->
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Animal Favorito</title>
+
+    <!--Sección de JavaScript para obtener parámetros de la URL y visualizarlos en el documento HTML  -->
+    <script>
+        // Obtener los parámetros 'name' y 'animal' de la URL desde el metodo post.
+        const params = new URLSearchParams(window.location.search);
+        const name = params.get('name');
+        const animal = params.get('animal');
+
+        // Mostrar el nombre del usuario y del animal en el cuerpo del documento
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('name').textContent = name;
+            document.getElementById('animal').textContent = animal;
+        });
+    </script>
+</head>
+
+<body>
+    <!-- Inicio de la sección del container princiapl de los datos -->
+    <div class="container">
+        <!-- Incorporación de el logo de la Univeridad -->
+        <img src="/image/logo_uneti.png" width="150" class="rounded-image" alt="Imagen del Animal Favorito">
+        <br>
+        <h1 style="text-align: left;">Resultados:</h1>
+        <p style="text-align: left; color:blue">Nombre del Usuario: <span style="color: black;" id="name"></span></p>
+        <p style="text-align: left; color:blue">Tu animal favorito es: <span style="color: black;" id="animal"></span></p>
+        <br><br>
+        <p>Para ir al formulario de tu animal favorito, haz clic en el enlace de abajo:</p>
+        <a href="/" class="btn">Retornar al Principio</a>
+    </div>
+</body>
+
+</html>

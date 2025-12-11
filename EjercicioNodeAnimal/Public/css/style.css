@@ -1,0 +1,56 @@
+/* Documentación:  
+Ejercicio de Animal favorito con Node.js
+Evaluación Práctica 1 - Ejercicio 1.
+Desarrollado por: Marinelly Rodriguez.
+Fecha de creación: 07-12-2025.
+Nombre del archivo: style.css
+Función: Archivo principal de los estilos que se usan en el ejercicio */
+
+/* Sección de los estilos de la pagina */
+
+/* Estilos para centrar el contenido   */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Estilo del contenedor */
+.container {
+    max-width: 600px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    background-color: #6ad0e9c5;
+}
+
+/* Estilos para el botón de enviar */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    outline: none;
+    color: #fff;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 9px #999;
+}
+.btn:hover {background-color: #45a049}
+.btn:active {
+    background-color: #45a049;
+    box-shadow: 0 5px #666;
+    transform: translateY(4px);
+}
+
+/* CSS para la imagen con borde redondeado */
+.rounded-image {
+    border-radius: 15px; /* Ajusta el valor para cambiar el radio de la esquina de la imagen de los animales */
+}
